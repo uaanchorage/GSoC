@@ -49,7 +49,7 @@ _Potential areas of improvement:_
 
 ***
 
-**[2] Extending GUARDA: Interactive Dashboard for Animal and Zoonotic Disease Prediction and Management in the Americas.**
+**[2] GUARDA: Interactive Dashboard for Animal and Zoonotic Disease Prediction and Management in the Americas.**
 
 **Mentors:** Andreia De Paula Vieira (apvieirabr -at- gmail.com) and Raymond Anthony (rxanthony -at- alaska.edu) 
 
@@ -82,7 +82,7 @@ _Potential areas of development:_
 
 ***
 
-**[3] Expanding Mojito: Energy-Aware Access, Curation, and Transfer of Polar Science Data in Mojo.**
+**[3] Mojito: Energy-Aware Access, Curation, and Transfer of Polar Science Data in Mojo.**
 
 **Mentors:** Douglas Causey (dcausey -at- alaska.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
