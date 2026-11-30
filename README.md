@@ -238,7 +238,7 @@ _Potential areas of development:_
 
 ***
 
-**[8] Extending DWiM: Advanced DICOM Retrieval, Volumetric Workflows, and Deep Learning Pipelines in MATLAB.**
+**[8] DWiM: Advanced DICOM Retrieval, Volumetric Workflows, and Deep Learning Pipelines in MATLAB.**
 
 **Mentors:** Suryansh Maurya (suryansh30deepa -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
