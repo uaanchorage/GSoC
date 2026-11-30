@@ -82,7 +82,40 @@ _Potential areas of development:_
 
 ***
 
-**[3] PERSONA: Precision Education for Resilient and Secure Open-source Networked Architectures via Elixir/OTP.**
+**[3] Expanding Mojito: Energy-Aware Access, Curation, and Transfer of Polar Science Data in Mojo.**
+
+**Mentors:** Douglas Causey (dcausey -at- alaska.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+
+**Overview:** Remote Arctic and polar field stations generate acoustic, optical, satellite, and environmental monitoring data. This project expands [Mojito](https://github.com/KathiraveluLab/Mojito) (Mojo-based Integrated Task Orchestrator) to **access**, **curate**, and **transfer** heterogeneous polar science data. Written in [Mojo](https://www.modular.com/mojo), Mojito combines compiled systems-level performance with seamless Python interoperability, enabling energy-efficient edge data curation, auditable selection provenance, and disruption-tolerant transfers between remote field nodes and public repositories such as the [NSF Arctic Data Center](https://arcticdata.io/).
+
+**Current Status:** Mojito currently implements an asynchronous Mojo-based task orchestration core within the KathiraveluLab distributed-systems ecosystem, but does not yet provide polar repository connectors, curation tasks, or disruption-tolerant transfer scheduling. This project establishes Mojito's polar cyberinfrastructure extension as a reproducible, open-source bridge between edge nodes, scientific repositories, and downstream ecological and climate analytics.
+
+_Potential areas of development:_
+- Polar Data Access Connectors: Implement modular Mojito task connectors to access, index, and normalize heterogeneous polar datasets (time-lapse imagery, acoustic streams, satellite imagery, and NetCDF/HDF5 environmental series) from public archives such as the NSF Arctic Data Center using Mojo's native Python interoperability (`xarray`, `NetCDF`, `rasterio`).
+- High-Performance Edge Curation in Mojo: Build SIMD-accelerated, memory-efficient Mojo curation tasks for automated quality control, deduplication, adaptive multi-resolution compression, anomaly/transient scoring, and missing-data/uncertainty flagging tailored to low-power Arctic edge devices.
+- Auditable Selection Provenance (W3C PROV & RO-Crate): Emit machine-readable [W3C PROV](https://www.w3.org/TR/prov-overview/) and [RO-Crate](https://www.researchobject.org/ro-crate/) manifests documenting every retention, compression, and discard action alongside protected baseline audit samples so downstream polar analyses remain reproducible and statistically unbiased.
+- Disruption-Tolerant & Link-Aware Data Transfer: Extend Mojito's asynchronous scheduler with resumable, priority-queued store-and-forward transfer pipelines supporting checksum verification, bandwidth budgeting, and simulated intermittent LEO, metered Iridium, and physical-recovery link profiles.
+- FAIR/CARE Governance, Benchmarks & Documentation: Attach FAIR metadata schemas and CARE/IARPC-aligned stewardship tags, benchmark Mojo vs. pure-Python curation throughput and resource footprints, and ship containerized demos with reproducible contributor documentation.
+
+**Expected Outcomes:** An open-source, well-tested Mojito polar data orchestration suite supporting uniform access to public Arctic/polar archives, compiled Mojo edge curation emitting W3C PROV and RO-Crate provenance manifests, and priority-aware disruption-tolerant data transfer benchmarked across emulated high-latitude link constraints. This project includes an applied research component evaluating compiled Mojo curation efficiency and provenance-preserving data transfer on public polar datasets.
+
+**Required Skills:** Python (including scientific data tooling such as NumPy, xarray, or NetCDF), systems programming readiness in Mojo (or C/C++/Rust experience translating cleanly to Mojo), asynchronous or distributed workflow engineering, data curation fundamentals, and Git/GitHub workflows. Familiarity with remote sensing, bioacoustics, Docker containerization, or delay-tolerant networking is beneficial.
+
+**Code Challenge:** Prior experience with Python scientific data pipelines, systems programming (Mojo, C/C++, or Rust), distributed workflows, or geospatial/environmental data processing is beneficial. Establish your experience through prior public repositories or code samples, and include a brief demonstration (e.g., a small Mojo or Mojo/Python-interop pipeline ingesting a sample public Arctic CSV/NetCDF dataset, applying a curation filter, emitting a provenance/checksum manifest, and benchmarking execution performance).
+
+**Source Code:** https://github.com/KathiraveluLab/Mojito
+
+**Discussion Forum:** https://github.com/KathiraveluLab/Mojito/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
+**[4] PERSONA: Precision Education for Resilient and Secure Open-source Networked Architectures via Elixir/OTP.**
 
 **Mentors:** Xin Zhao (xzhao1 -at- seattleu.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) 
 
@@ -115,7 +148,7 @@ _Potential areas of development:_
 
 ***
 
-**[4] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
+**[5] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
 
 **Mentors:** Jia Song (jsong -at- uidaho.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
@@ -150,7 +183,7 @@ _Potential areas of development:_
 
 
 
-**[5] Understanding proximity in locations and emotions through digitized memories.**
+**[6] Understanding proximity in locations and emotions through digitized memories.**
 
 **Mentors:** Mohamed Abdullah F (abdullahfakrudeen2020 -at- gmail.com) and David P. Moxley (dpmoxley -at- alaska.edu).
 
@@ -178,7 +211,7 @@ _Potential areas of development:_
 
 
 
-**[6] WATER: Workflow Allocation Towards Edge Resources.**
+**[7] WATER: Workflow Allocation Towards Edge Resources.**
 
 **Mentors:** Chalinda Weerasinghe (chalindaweerasinghe -at- gmail.com) and Karthik Sathish (karthiksathishjeemain -at- gmail.com) 
 
