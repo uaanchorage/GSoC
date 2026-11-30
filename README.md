@@ -236,7 +236,33 @@ _Potential areas of development:_
 
 ***
 
-**[8] DWiM: Advanced DICOM Retrieval, Volumetric Workflows, and Deep Learning Pipelines in MATLAB.**
+**[8] Saudade: Co-creating personalized "precision games" from fond memories using Super Intelligence (SI) Loop Engineering.**
+
+**Mentors:** David P. Moxley (dpmoxley -at- alaska.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu).
+
+**Overview:** Building on [DREAMS](https://github.com/KathiraveluLab/DREAMS), which digitizes personal memories such as drawings and photographs to support recovery and emotional well-being, [Saudade](https://github.com/KathiraveluLab/saudade/) is a new project that expands digitized artistic expression into interactive, AI-assisted "precision games." As a motivating prototype, [memories](https://kathiravelulab.github.io/memories/) ([source](https://github.com/KathiraveluLab/memories)) recreates a public transport and neighborhood exploration experience across Lisboa based on one creator's fond memories. For another person, that cherished setting will be entirely different: another city, a childhood neighborhood, a historical era, or an imaginative world such as an underwater mermaid kingdom. Unlike traditional serious games where software engineers build a single game for end users and maintenance stalls once developers move on, **Saudade** turns the players themselves into the game developers through a guided "Game Development Workshop." Using **Super Intelligence (SI) Loop Engineering**, autonomous and self-verifying agentic control loops guide non-programmers from personal stories, sketches, or photos to a playable, browser-ready personalized game within a workshop setting. Because participants may carry difficult past experiences, Saudade incorporates strict content and safety guardrails that orient creators toward uplifting memories ("their happy place") and prevent violent or disturbing themes. Furthermore, when workshop participants play and review one another's portfolios, structured evaluation guardrails ensure appreciative, constructive peer feedback rather than dismissive critiques.
+
+**Current Status:** **Saudade** is a brand-new greenfield project hosted at https://github.com/KathiraveluLab/saudade/. While we have developed [memories](https://github.com/KathiraveluLab/memories) (a zero-dependency web-based 3D and 2.5D exploration game inspired by Lisboa) and [DREAMS](https://github.com/KathiraveluLab/DREAMS) (a platform for digitizing personal memories) as motivating prototypes, *memories* is a single hand-crafted instance rather than a generalizable workshop platform. Saudade will be built from the ground up as a reusable SI Loop Engineering platform that lets non-technical workshop participants generate, verify, showcase, and positively peer-evaluate their own personalized games.
+
+**Expected Outcomes:** Architect and implement the new **Saudade** platform and Game Development Workshop workflow powered by Super Intelligence (SI) Loop Engineering, including: 1) an interactive memory-elicitation and "happy place" onboarding module in Python/TypeScript with automated non-violence and emotional-safety guardrails; 2) an SI Loop Engineering generator and automated verification loop (checking spatial layout, playability, collision integrity, and content safety) that compiles a participant's fond memories into a standalone playable HTML5 Canvas web game deployable to GitHub Pages; and 3) a portfolio showcase and guarded peer-evaluation module that enables workshop participants to play each other's games and exchange structured, encouraging feedback. This project also includes a research component investigating player-as-developer co-creation and precision games as augmented artistic representations.
+
+**Required Skills:** Python, TypeScript/JavaScript (HTML5 Canvas), and agentic AI / Super Intelligence (SI) Loop Engineering.
+
+**Code Challenge:** Play [memories](https://kathiravelulab.github.io/memories/), explore its [source repository](https://github.com/KathiraveluLab/memories) alongside the new [Saudade repository](https://github.com/KathiraveluLab/saudade/), and submit a small prototype or pull request demonstrating how an automated verification or SI loop can generate or validate a custom neighborhood, landmark interior, or positive-memory guardrail check from a short user memory description.
+
+**Source Code:**  https://github.com/KathiraveluLab/saudade/ (new project; motivating prototypes at https://github.com/KathiraveluLab/memories and https://github.com/KathiraveluLab/DREAMS)
+
+**Discussion Forum**: https://github.com/KathiraveluLab/saudade/discussions/
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** AI-Developed (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
+**[9] DWiM: Advanced DICOM Retrieval, Volumetric Workflows, and Deep Learning Pipelines in MATLAB.**
 
 **Mentors:** Suryansh Maurya (suryansh30deepa -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
@@ -270,7 +296,7 @@ _Potential areas of improvement:_
 **Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
-**[9] DIA: Creating Shareable "Albums" from Locally Stored DICOM Images.**
+**[10] DIA: Creating Shareable "Albums" from Locally Stored DICOM Images.**
 
 **Mentors:** Ananth Reddy (bananthreddy30 -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
