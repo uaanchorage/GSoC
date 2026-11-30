@@ -82,9 +82,43 @@ _Potential areas of development:_
 
 ***
 
+***
+**[3] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
+
+**Mentors:** Jia Song (jsong -at- uidaho.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+
+**Overview:** Undergraduate cybersecurity and distributed-systems courses often struggle to bridge binary vulnerability discovery, high-assurance coding standards (such as MISRA-C), and realistic networked services, especially as learners increasingly adopt Super Intelligence (SI) coding assistants that can silently introduce memory-safety flaws and protocol defects. [BASTION](https://github.com/KathiraveluLab/BASTION) (Binary Analysis and Security Testing via Interactive Open-source Networks) is an open-source, containerized security-testing and gamified fuzzing framework built in [Rust](https://www.rust-lang.org/) atop [LibAFL](https://github.com/AFLplusplus/LibAFL) (alongside [AFL++](https://aflplus.plus/) and sanitizer instrumentation). BASTION converts coverage-calibrated fuzzing, automated grammar-based protocol fuzzing, MISRA-C static compliance checking, and binary crash triage into reproducible, hands-on interactive quests over realistic distributed C/C++ services. Learners instrument fuzzing harnesses, calibrate branch coverage, patch malformed-input crashes and synthetic privacy-policy leaks, and validate compliance before promoting hardened services, while instructors can export self-contained modules to the national [CLARK](https://clark.center/) cybersecurity digital library and stream structured progress telemetry to precision-education platforms such as [PERSONA](https://github.com/KathiraveluLab/PERSONA).
+
+**Current Status:** BASTION is a newly initialized open-source initiative uniting cybersecurity research at the University of Idaho's Center for Secure and Dependable Systems (CSDS) with distributed systems and computing education research at the University of Alaska Anchorage (UAA). It builds on prior research in coverage-calibrated fuzzing, automated grammar-based fuzzing, binary defense systems, MISRA-C compliance, and CLARK cybersecurity curriculum authoring, as well as prior distributed-systems and serious-game teaching prototypes. No unified Rust and LibAFL open-source sandbox currently combines coverage-calibrated grammar fuzzing, automated MISRA-C compliance gates, and containerized gamified telemetry for distributed networked targets.
+
+_Potential areas of development:_
+- Rust & LibAFL Coverage-Calibrated Fuzzing Core: Implement a modular Rust fuzzing orchestrator using LibAFL with coverage calibration, seed-corpus management, and AddressSanitizer/UBSan crash triage over containerized C/C++ networked services.
+- Automated Grammar-Based Protocol Fuzzing: Build structured grammar mutators targeting distributed and edge message formats (e.g., store-and-forward queues and synthetic API payloads) to expose parser vulnerabilities, state bugs, and synthetic data leaks.
+- MISRA-C & Policy Verification Pipeline: Integrate static compliance verification (MISRA-C rule checks and synthetic privacy-policy assertions with zero live client data) alongside dynamic fuzzing gates.
+- Gamified Quest Progression & Telemetry Bridge: Design tiered challenge verification (branch-coverage thresholds, zero sanitizer crashes, and compliance pass criteria) with clean JSON telemetry export compatible with [PERSONA](https://github.com/KathiraveluLab/PERSONA).
+- Rootless Containers & CLARK Module Packaging: Deliver zero-install OCI/Docker lab bundles, automated GitHub Actions verification pipelines, and CLARK-ready educator metadata and onboarding documentation.
+
+**Expected Outcomes:** A modular, well-tested Rust and LibAFL open-source fuzzing and compliance sandbox (BASTION) supporting coverage-calibrated and grammar-based fuzzing, automated MISRA-C and sanitizer verification, at least two reproducible containerized distributed-service security challenge labs, structured JSON telemetry export, and CLARK-ready curriculum documentation. This project includes an applied research component examining fuzzing coverage calibration and automated vulnerability-remediation pedagogy.
+
+**Required Skills:** Rust (with readiness to work with LibAFL), C/C++ fundamentals, systems security or fuzzing basics (sanitizers, binary analysis, or static analysis), Docker/containerization, automated testing, and Git/GitHub workflows. Familiarity with AFL++, LLVM/Clang tooling, MISRA-C, or distributed networking protocols is beneficial.
+
+**Code Challenge:** Experience with Rust, C/C++, fuzzing (AFL++, libFuzzer, or LibAFL), binary analysis, or systems security is beneficial. Establish your experience through prior public projects or related code samples, and include a brief demonstration (e.g., a minimal Rust/LibAFL or AFL++ harness fuzzing a small C parser with AddressSanitizer enabled, accompanied by automated tests and clear build documentation).
+
+**Source Code:** https://github.com/KathiraveluLab/BASTION
+
+**Discussion Forum:** https://github.com/KathiraveluLab/BASTION/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
 
 
-**[3] Understanding proximity in locations and emotions through digitized memories.**
+
+**[4] Understanding proximity in locations and emotions through digitized memories.**
 
 **Mentors:** Mohamed Abdullah F (abdullahfakrudeen2020 -at- gmail.com) and David P. Moxley (dpmoxley -at- alaska.edu).
 
@@ -112,7 +146,7 @@ _Potential areas of development:_
 
 
 
-**[4] WATER: Workflow Allocation Towards Edge Resources.**
+**[5] WATER: Workflow Allocation Towards Edge Resources.**
 
 **Mentors:** Chalinda Weerasinghe (chalindaweerasinghe -at- gmail.com) and Karthik Sathish (karthiksathishjeemain -at- gmail.com) 
 
