@@ -329,6 +329,33 @@ _Potential areas of development:_
 ***
 
 
+
+
+**[11] Faro: High-throughput streaming and multimodal near-duplicate detection at scale.**
+
+**Mentors:** Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) and David P. Moxley (dpmoxley -at- alaska.edu).
+
+**Overview:** Near-duplicate data pervades modern data-intensive workflows: copy-forward clinical progress notes in healthcare, burst photographs and repeated journal entries in digital recovery platforms such as [DREAMS](https://github.com/KathiraveluLab/DREAMS), and redundant web or synthetic documents polluting Retrieval-Augmented Generation (RAG) and agentic AI pipelines. [Faro](https://github.com/KathiraveluLab/Faro/) is a fast near-duplicate detection framework written in Go using MinHash and Locality-Sensitive Hashing (LSH). Currently, batch text deduplication cannot serve real-time multimodal streams or isolate small meaningful changes (deltas) inside largely duplicated records. This project extends Faro into a streaming, multimodal near-duplicate detection engine and microservice capable of indexing text spans, perceptual image sketches, and quantized embeddings in real time.
+
+**Current Status:** Faro currently provides a Go implementation of MinHash and LSH for set/text similarity. It does not yet support streaming incremental LSH indexes, perceptual image/multimodal hashing, span-level delta extraction (preserving novel edits inside near-duplicate records), or a gRPC/REST service with Python bindings for downstream AI and digital health applications.
+
+**Expected Outcomes:** Architect and benchmark next-generation capabilities in Faro, including: 1) concurrent, memory-efficient streaming LSH and SimHash indexes in Go supporting incremental insertions and sliding windows; 2) perceptual image hashing and span-level delta detection so downstream applications can cluster burst photos or isolate novel edits within near-duplicate documents; and 3) a lightweight gRPC/HTTP API and Python client SDK validated on real-world workloads (such as DREAMS multimodal memory collections, clinical/archival corpora, or RAG document streams).
+
+**Required Skills:** Go (concurrency, memory optimization, benchmarking), Python, probability/hashing algorithms (MinHash, SimHash, LSH), and gRPC/REST APIs.
+
+**Code Challenge:** Clone and run [Faro](https://github.com/KathiraveluLab/Faro/), benchmark its current MinHash/LSH pipeline on a sample dataset of near-duplicate texts or images, and submit a pull request or prototype demonstrating an optimization, benchmark suite, or incremental LSH/perceptual-hash extension in Go.
+
+**Source Code:**  https://github.com/KathiraveluLab/Faro/
+
+**Discussion Forum**: https://github.com/KathiraveluLab/Faro/discussions/
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
 You are welcome to propose new open-source project ideas, especially those that serve the state of Alaska and its people. Please use the below template to create new project ideas. However, if you are proposing a new project idea as a contributor, make sure they are relevant to Alaska specifically and the circumpolar north in general. Also, contact potential mentors from the above-listed mentors and confirm their interest in your project idea before drafting an entire proposal based on your own idea.
 
 ***
