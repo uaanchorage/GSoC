@@ -49,7 +49,40 @@ _Potential areas of improvement:_
 
 ***
 
-**[2] PERSONA: Precision Education for Resilient and Secure Open-source Networked Architectures via Elixir/OTP.**
+**[2] Extending GUARDA: Interactive Dashboard for Animal and Zoonotic Disease Prediction and Management in the Americas.**
+
+**Mentors:** Andreia De Paula Vieira (apvieirabr -at- gmail.com) and Raymond Anthony (rxanthony -at- alaska.edu) 
+
+**Overview:** Major animal and zoonotic diseases pose escalating One Health threats across the Americas, affecting wildlife, livestock systems, food security, and human communities. While international surveillance portals such as the World Animal Health Information System ([WAHIS](https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/sharing-other-important-animal-health-information-with-woah/)) from the World Organisation for Animal Health (WOAH) and regional epidemiological resources from the Pan American Health Organization ([PAHO](https://www.paho.org/en)) collect rich outbreak and animal-health records, these heterogeneous sources are difficult to synthesize into transparent, long-horizon decision-support tools. This project extends [GUARDA](https://github.com/KathiraveluLab/GUARDA) (Gateway for Uniform Access to Remote Data and Analytics), an open-source [Elixir](https://elixir-lang.org/) gateway designed to unify remote data sources and analytics workflows, into an interactive animal and zoonotic disease prediction and management dashboard for the Americas. Collaborating closely with domain researchers, contributors will identify multi-dimensional determinants driving disease evolution and spread, formalize ethical, epistemological, and epidemiological factors in a transparent risk-analysis model, and feed historical reconstructions and multi-decade to century-scale scenario projections into a live dashboard with explicit uncertainty and reporting-bias indicators.
+
+**Current Status:** GUARDA currently provides an Elixir-based distributed gateway foundation for unified access to remote datasets and analytics pipelines, but does not yet include connectors for WOAH WAHIS or PAHO surveillance datasets, a multi-factor One Health risk-analysis engine, or a geospatial disease-management dashboard. This project establishes GUARDA's first end-to-end One Health surveillance and scenario-forecasting extension, combining collaborative interdisciplinary research on ethical, epistemological, and epidemiological risk factors with open-source software engineering.
+
+_Potential areas of development:_
+- WAHIS & PAHO Remote Data Connectors in GUARDA: Build supervised Elixir ingestion, harmonization, and provenance-tracking pipelines pulling and caching Americas animal and zoonotic disease datasets from WOAH WAHIS and PAHO with explicit missing-data and reporting-lag metadata.
+- Determinant Identification & Multi-Factor Risk Taxonomy: Collaborate with the mentors to formalize epidemiological (host, pathogen, environmental, and cross-border movement), epistemological (surveillance coverage, data gaps, diagnostic uncertainty, and model assumptions), and ethical (animal welfare, equitable regional risk, and intervention trade-offs) determinants in a structured schema.
+- Predictive & Long-Horizon Scenario Modeling Engine: Implement historical disease-evolution analysis and scenario-based predictive risk models (using Elixir `Explorer`/`Nx` or a containerized Python analytics service connected through GUARDA) projecting disease risk trajectories across multi-decade to next-century horizons with calibrated uncertainty bands.
+- Interactive Americas Disease-Management Dashboard: Build a responsive web dashboard (e.g., via [Phoenix LiveView](https://hexdocs.pm/phoenix_live_view/) with geospatial mapping and interactive charts) enabling users to filter major animal and zoonotic diseases, explore contributing determinants, run scenario comparisons, and inspect ethical and epistemic risk flags.
+- Reproducible Pipelines, Testing & Documentation: Deliver automated tests, containerized local deployment, open datasets/schemas, and clear researcher-facing documentation explaining model assumptions and governance considerations.
+
+**Expected Outcomes:** An open-source GUARDA extension comprising harmonized WAHIS/PAHO ingestion connectors for the Americas, a documented ethical-epistemological-epidemiological determinant taxonomy, a reproducible predictive and scenario-based risk-modeling pipeline, and an interactive web dashboard visualizing historical disease evolution and long-horizon risk trajectories. This project includes a collaborative research component co-developing the conceptual risk-analysis factors with the mentors.
+
+**Required Skills:** Elixir (or strong backend web/data-engineering experience with willingness to ramp up in Elixir and GUARDA), Python or statistical/data-science modeling, data visualization and geospatial dashboards, REST/data ingestion pipelines, and Git/GitHub workflows. Interest in One Health, epidemiology, public health informatics, or bioethics/responsible modeling is beneficial.
+
+**Code Challenge:** Prior experience with data ingestion pipelines, predictive modeling, epidemiological or geospatial dashboards, or Elixir/Python analytics is beneficial. Establish your experience through prior public repositories or code samples, and include a brief prototype or analytical notebook demonstrating ingestion and visualization of sample public disease-surveillance records (with documented data-quality or uncertainty notes).
+
+**Source Code:** https://github.com/KathiraveluLab/GUARDA
+
+**Discussion Forum:** https://github.com/KathiraveluLab/GUARDA/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
+**[3] PERSONA: Precision Education for Resilient and Secure Open-source Networked Architectures via Elixir/OTP.**
 
 **Mentors:** Xin Zhao (xzhao1 -at- seattleu.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) 
 
@@ -82,8 +115,7 @@ _Potential areas of development:_
 
 ***
 
-***
-**[3] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
+**[4] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
 
 **Mentors:** Jia Song (jsong -at- uidaho.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
@@ -118,7 +150,7 @@ _Potential areas of development:_
 
 
 
-**[4] Understanding proximity in locations and emotions through digitized memories.**
+**[5] Understanding proximity in locations and emotions through digitized memories.**
 
 **Mentors:** Mohamed Abdullah F (abdullahfakrudeen2020 -at- gmail.com) and David P. Moxley (dpmoxley -at- alaska.edu).
 
@@ -146,7 +178,7 @@ _Potential areas of development:_
 
 
 
-**[5] WATER: Workflow Allocation Towards Edge Resources.**
+**[6] WATER: Workflow Allocation Towards Edge Resources.**
 
 **Mentors:** Chalinda Weerasinghe (chalindaweerasinghe -at- gmail.com) and Karthik Sathish (karthiksathishjeemain -at- gmail.com) 
 
