@@ -48,8 +48,40 @@ _Potential areas of improvement:_
 
 ***
 
+**[2] PERSONA: Precision Education for Resilient and Secure Open-source Networked Architectures via Elixir/OTP.**
 
-**[2] Understanding proximity in locations and emotions through digitized memories.**
+**Mentors:** Xin Zhao (xzhao1 -at- seattleu.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) 
+
+**Overview:** Traditional distributed systems and cybersecurity courses rely on one-size-fits-all textbook exercises that disengage non-traditional students, K-12 youth, and neurodivergent learners (including people with autism, especially artists and people with artistic talents). Inspired by precision medicine, [PERSONA](https://github.com/KathiraveluLab/PERSONA) (Precision Education for Resilient and Secure Open-source Networked Architectures) operationalizes precision education by pairing multi-dimensional learner profiles and special interests with fixed systems-engineering learning invariants. Rather than diluting technical rigor, PERSONA generates individualized serious games that teach identical distributed-systems concepts (message passing, fault tolerance, network partitions, and state reconciliation) through themes tailored to each learner. Built on [Elixir](https://elixir-lang.org/) and the BEAM/OTP actor runtime, PERSONA models learner personas, active game sessions, and simulated network nodes as isolated, fault-tolerant supervised processes, delivering zero-install, accessible browser serious games through [Phoenix LiveView](https://hexdocs.pm/phoenix_live_view/) alongside a bounded Super Intelligence (SI) loop-engineering pipeline constrained by Model-Based Systems Engineering (MBSE) and Software Product Line (SPL) templates.
+
+**Current Status:** PERSONA is a newly initialized open-source initiative laying the foundational software architecture for collaborative Computing Education Research across Alaska, Washington, and Idaho. While our team brings prior prototypes in serious games for Alaska Native heritage and active peer learning for distributed systems, no unified Elixir/OTP framework currently exists to represent learner personas as supervised actor processes, run MBSE/SPL-constrained SI scenario generation with deterministic test gates, or deliver WCAG-accessible, fault-tolerant serious games through Phoenix LiveView.
+
+_Potential areas of development:_
+- OTP Actor & Supervision Core: Model learner profiles, active game instances, and simulated distributed nodes as fault-isolated GenServer processes with supervision trees and live telemetry logging.
+- Accessible Phoenix LiveView Serious-Game Player: Build a zero-install, WCAG-accessible browser interface supporting at least two contrasting themed scenarios (e.g., visual gallery synchronization and rural outage routing) backed by identical distributed-systems invariants.
+- MBSE/SPL Scenario Schema & Bounded SI Loop Engineering: Design declarative scenario specifications and a bounded generate-verify-refine pipeline validated deterministically via [ExUnit](https://hexdocs.pm/ex_unit/), [StreamData](https://hexdocs.pm/stream_data/) property-based tests, Credo, and [Dialyzer](https://www.erlang.org/doc/apps/dialyzer/dialyzer.html).
+- Multi-Node Fault-Injection Scenarios: Implement reproducible distributed failure quests (node crashes, message loss, and partition recovery) that let learners observe and repair live cluster behavior.
+- Reproducible CI & Open Documentation: Establish automated GitHub Actions verification gates, contributor onboarding guides, and architecture documentation supporting future academic and community contributors.
+
+**Expected Outcomes:** A modular, well-tested Elixir/OTP and Phoenix LiveView core for PERSONA demonstrating fault-tolerant multi-node serious-game execution, declarative MBSE/SPL scenario synthesis verified by deterministic automated test gates, and at least two accessible themed distributed-systems game modules ready for classroom piloting and follow-on research evaluation.
+
+**Required Skills:** Elixir (or strong functional/concurrent programming experience with readiness to ramp up in Elixir/OTP), Phoenix LiveView, distributed systems fundamentals, automated testing, and Git/GitHub workflows. Familiarity with Model-Based Systems Engineering (MBSE), web accessibility (WCAG/UDL), or LLM/SI API integration is beneficial.
+
+**Code Challenge:** Experience with Elixir, Erlang, functional programming, or distributed systems is beneficial. Establish your experience through prior public projects or related code samples, and include a brief demonstration (e.g., a supervised Elixir GenServer state machine or minimal Phoenix LiveView prototype with ExUnit tests) illustrating fault recovery and clean documentation.
+
+**Source Code:** https://github.com/KathiraveluLab/PERSONA
+
+**Discussion Forum:** https://github.com/KathiraveluLab/PERSONA/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+***
+
+
+
+**[3] Understanding proximity in locations and emotions through digitized memories.**
 
 **Mentors:** Mohamed Abdullah F (abdullahfakrudeen2020 -at- gmail.com) and David P. Moxley (dpmoxley -at- alaska.edu).
 
@@ -75,7 +107,7 @@ _Potential areas of improvement:_
 
 
 
-**[3] WATER: Workflow Allocation Towards Edge Resources.**
+**[4] WATER: Workflow Allocation Towards Edge Resources.**
 
 **Mentors:** Chalinda Weerasinghe (chalindaweerasinghe -at- gmail.com) and Karthik Sathish (karthiksathishjeemain -at- gmail.com) 
 
