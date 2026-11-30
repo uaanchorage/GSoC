@@ -238,6 +238,41 @@ _Potential areas of development:_
 
 ***
 
+**[8] Extending DWiM: Advanced DICOM Retrieval, Volumetric Workflows, and Deep Learning Pipelines in MATLAB.**
+
+**Mentors:** Suryansh Maurya (suryansh30deepa -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+
+**Overview:** DICOM (Digital Imaging and Communications in Medicine) is the foundational radiographic imaging standard governing how scanners, PACS (Picture Archiving and Communication Systems), and clinical imaging infrastructure store files and exchange studies over TCP. Because machine learning pipelines cannot execute directly inside clinical scanners and PACS, research frameworks must retrieve studies in real time or on demand, strip protected health information (PHI) through rigorous anonymization, extract structured textual metadata into databases or tabular formats, and standardize 2D/3D medical images for downstream deep learning.
+
+MATLAB's [Medical Imaging Toolbox](https://www.mathworks.com/products/medical-imaging.html) (backed by the [DICOM Toolkit (DCMTK)](https://dicom.offis.de/dcmtk.php.en)) and [Image Processing Toolbox](https://www.mathworks.com/products/image-processing.html) provide native capabilities for [direct DICOM processing](https://www.mathworks.com/help/images/dicom-support-in-the-image-processing-toolbox.html), [3-D medical image spatial referencing](https://www.mathworks.com/help/medical-imaging/ug/read-process-and-write-3-d-medical-image-with-spatial-referencing.html), [DICOM-RT Region-of-Interest contour extraction](https://www.mathworks.com/help/images/ref/dicomcontours.html), [volumetric deep learning on DICOM and NIfTI data](https://www.mathworks.com/help/deeplearning/ug/preprocess-volumes-for-deep-learning.html), and [bidirectional MATLAB--Python interoperability](https://www.mathworks.com/products/matlab/matlab-and-python.html). [DWiM](https://github.com/KathiraveluLab/DWiM) (DICOM Workflows in MATLAB) builds an open-source MATLAB counterpart to the Python-based [Niffler](https://github.com/Emory-HITI/Niffler) framework, connecting PACS infrastructure (emulated safely via [Orthanc](https://www.orthanc-server.com/) populated with anonymized public datasets from [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/)) with reproducible medical-imaging analytics and deep learning pipelines.
+
+**Current Status:** DWiM is an active open-source framework extending prior development and GSoC contributions. The existing codebase already provides core MATLAB workflows for Orthanc PACS integration, real-time and on-demand DICOM retrieval, metadata extraction, baseline anonymization, and automated 3D volume assembly, slice sorting, and isotropic resampling. This project expands DWiM from a working prototype into a mature, rigorously tested, multi-modality medical imaging workflow suite benchmarked against Python-based alternatives.
+
+_Potential areas of improvement:_
+- DICOM-RT, ROI Extraction & Volumetric Export: Extend DWiM's 3D assembly and isotropic resampling modules to support DICOM-RT structure sets (`dicomcontours`), automated Region-of-Interest (ROI) mask generation, spatial-referencing preservation, and standardized NIfTI export for deep learning pipelines.
+- Hardened Privacy & De-Identification Auditing: Expand DICOM anonymization to cover DICOM PS3.15 confidentiality profiles, private-tag scrubbing, burned-in pixel-text detection checks, and automated audit logs verifying PHI removal without degrading downstream ML utility.
+- Modular Deep Learning & Hybrid MATLAB--Python Workflows: Implement reusable reference pipelines (such as scanner-utilization analytics, modality quality filtering, and volumetric classification/segmentation on public TCIA cohorts) leveraging MATLAB Deep Learning Toolbox and seamless Python interoperability.
+- Resilient PACS Streaming & Multi-Endpoint Retrieval: Strengthen real-time and batch Orthanc retrieval with fault-tolerant retries, resumable queue handling for large multi-series studies, and throughput/memory profiling under realistic network constraints.
+- Automated Verification, Benchmarks & Research Evaluation: Build comprehensive MATLAB Unit Test suites, containerized Orthanc + TCIA test fixtures (avoiding any sensitive PHI), reproducible performance and usability benchmarks comparing DWiM against Niffler, and scholarly documentation highlighting DWiM's scientific contributions beyond existing standalone MATLAB DICOM scripts.
+
+**Expected Outcomes:** A production-ready, thoroughly tested release of DWiM targeting current MATLAB releases (e.g., R2026a) featuring expanded DICOM-RT/3D volumetric processing, auditable anonymization, fault-tolerant Orthanc retrieval, at least two reproducible end-to-end ML/analytics reference workflows validated on public TCIA datasets, and empirical benchmarks quantifying DWiM's performance and interoperability against existing DICOM research pipelines.
+
+**Required Skills:** MATLAB (including Medical Imaging Toolbox or Image Processing Toolbox familiarity), DICOM or biomedical image processing fundamentals, automated testing, and Git/GitHub workflows. Familiarity with Python interoperability, Docker/Orthanc, NIfTI, or deep learning on medical imaging is a plus.
+
+**Code Challenge:** Prior experience with MATLAB should be established through previous public repositories or code samples. Explore the existing [DWiM](https://github.com/KathiraveluLab/DWiM) repository, identify a concrete enhancement or bug fix, and include a brief demonstration (e.g., a MATLAB script loading a public anonymized TCIA DICOM series, validating metadata/spatial referencing, or executing a unit-tested preprocessing step).
+
+**Source Code:** https://github.com/KathiraveluLab/DWiM
+
+**Discussion Forum:** https://github.com/KathiraveluLab/DWiM/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
 
 You are welcome to propose new open-source project ideas, especially those that serve the state of Alaska and its people. Please use the below template to create new project ideas. However, if you are proposing a new project idea as a contributor, make sure they are relevant to Alaska specifically and the circumpolar north in general. Also, contact potential mentors from the above-listed mentors and confirm their interest in your project idea before drafting an entire proposal based on your own idea.
 
