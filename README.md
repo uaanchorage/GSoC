@@ -272,6 +272,37 @@ _Potential areas of improvement:_
 **Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
+**[9] DIA: Creating Shareable "Albums" from Locally Stored DICOM Images.**
+
+**Mentors:** Ananth Reddy (bananthreddy30 -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+
+**Overview:** DICOM datasets downloaded from PACS environments typically remain on local research servers or clusters where a DICOM retriever (`C-MOVE`) runs. To conduct imaging experiments, researchers must query textual DICOM metadata to isolate relevant subsets of studies and share those curated subsets with collaborators. Currently, creating and sharing structured "albums" from locally stored DICOM images is cumbersome and often relies on manual file-transfer workarounds (such as `rclone`). [DIA](https://github.com/KathiraveluLab/dia) (DICOM Image Albums) is a dedicated [Elixir](https://elixir-lang.org/)-based repository in KathiraveluLab created to turn locally stored DICOM collections into queryable, shareable research albums integrated with open-source medical imaging viewers.
+
+**Current Status:** The [DIA](https://github.com/KathiraveluLab/dia) repository has been established as the dedicated open-source home for DICOM Image Albums (separate from `Diomede`, which handles dynamic DICOM endpoint routing). Core album-generation, metadata-querying, shareable link creation, and viewer-integration workflows remain to be implemented in DIA to replace manual sharing processes.
+
+_Potential areas of development:_
+- Local DICOM Metadata Indexing & Filtering: Parse and query textual DICOM metadata from local study directories (tested strictly on public anonymized cohorts such as [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/)) to assemble targeted image subsets.
+- Shareable Album & Viewer Integration: Connect DIA with [Kheops](https://docs.kheops.online/) (which natively integrates with [OHIF Viewer](https://ohif.org/)) or interoperable DICOMweb/[Orthanc](https://www.orthanc-server.com/) endpoints (drawing on subset-sharing concepts from [MEDIator](https://github.com/sharmalab/MEDIator)) so curated local subsets can be inspected in-browser and shared via unique album URLs without reinventing existing viewers.
+- Streamlined Researcher Workflow: Expose a clean CLI or lightweight web interface in DIA to create, update, and verify anonymized DICOM albums with minimal setup overhead.
+- Automated Tests & Reproducible Docs: Provide containerized sample-data test fixtures, unit/integration tests, and clear contributor and researcher documentation.
+
+**Expected Outcomes:** A working, well-tested open-source release of [DIA](https://github.com/KathiraveluLab/dia) allowing researchers to query locally stored DICOM metadata, package curated image subsets into shareable albums, and open them directly in OHIF Viewer (via Kheops or a justified lightweight alternative), replacing manual file-sharing workflows. Contributors are encouraged to reuse and integrate Kheops or established open-source components rather than reinventing the wheel unless there is a compelling technical reason.
+
+**Required Skills:** Elixir (matching the DIA codebase) or Python/REST API integration with readiness to contribute in Elixir, basic familiarity with DICOM metadata, and Git/GitHub workflows.
+
+**Code Challenge:** Experience working with DICOM images, Elixir, or Python from previous projects or a small sample script (e.g., querying metadata from anonymized DICOM files and grouping matching series into a manifest) will be a plus.
+
+**Source Code:** https://github.com/KathiraveluLab/dia
+
+**Discussion Forum:** https://github.com/KathiraveluLab/dia/discussions
+
+**Effort:** 90 Hours
+
+**Difficulty Level:** Easy
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
 
 
 You are welcome to propose new open-source project ideas, especially those that serve the state of Alaska and its people. Please use the below template to create new project ideas. However, if you are proposing a new project idea as a contributor, make sure they are relevant to Alaska specifically and the circumpolar north in general. Also, contact potential mentors from the above-listed mentors and confirm their interest in your project idea before drafting an entire proposal based on your own idea.
