@@ -45,6 +45,7 @@ _Potential areas of improvement:_
 
 **Difficulty Level:** Intermediate
 
+**Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
 
@@ -77,6 +78,8 @@ _Potential areas of development:_
 
 **Difficulty Level:** Intermediate
 
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
 ***
 
 
@@ -102,6 +105,8 @@ _Potential areas of development:_
 **Effort:** 350 Hours
 
 **Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
 
@@ -130,6 +135,8 @@ _Potential areas of development:_
 
 **Difficulty Level:** Intermediate
 
+**Suggested AI Use:** AI-Developed (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
 ***
 
 
@@ -157,5 +164,7 @@ You are welcome to propose new open-source project ideas, especially those that 
 **Effort:** 90/175/350 Hours
 
 **Difficulty Level:** Easy/Intermediate/Hard
+
+**Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
