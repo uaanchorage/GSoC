@@ -329,9 +329,71 @@ _Potential areas of development:_
 ***
 
 
+**[11] Bio-Block: Decentralized Access Delegation and Authenticated Streaming.**
+
+**Mentors:** Karthik Sathish (karthiksathishjeemain -at- gmail.com) and Ashutosh Ingole (ashingole -at- gmail.com).
+
+**Overview:** This project extends [Bio-Block](https://github.com/healthyinc/bio-block), an open-source decentralized document management system for healthcare and research datasets, to establish end-to-end cryptographic access control and memory-safe authenticated streaming without relying on shared client keys or trusted intermediary servers. Datasets stored on decentralized storage such as the InterPlanetary File System (IPFS) should only become decryptable by authorized researchers after verifiable on-chain settlement, even when streaming multi-gigabyte medical archives across low-bandwidth or rural clinic networks in places such as Alaska. This security architecture can combine browser-native authenticated chunked encryption via the [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/), threshold proxy re-encryption (PRE) primitives such as [pyUmbral](https://github.com/nucypher/pyUmbral) or [Threshold TACo](https://docs.threshold.network/applications/threshold-access-control), keyed Hash-based Message Authentication Code (HMAC) pseudonymization, and replay-resistant typed request signing under Ethereum Improvement Proposal 712 ([EIP-712](https://eips.ethereum.org/EIPS/eip-712)). The goal here is to unify and harden Bio-Block into a zero-trust reference platform for verifiable research data exchange.
+
+**Current Status:** Bio-Block currently provides prototype React/Next.js frontends, Express and FastAPI backends, multimodal de-identification pipelines, and Solidity smart contracts on the `dev` branch, but relies on a shared client-side encryption key (`Issue #225`), unauthenticated chunk framing, and separate service stacks that need to be unified and hardened for `main`.
+
+_Potential areas of improvement:_
+- Per-Dataset Threshold Proxy Re-Encryption & Access Leases: Replace the shared client encryption key (`Issue #225`) with per-upload ephemeral Data Encryption Keys (DEKs) and threshold re-encryption capsules supporting time-bounded access leases and seller revocation gated on on-chain settlement.
+- Constant-Memory Authenticated Streaming & Random-Access Seeking: Implement browser-native `AES-256-GCM` (Advanced Encryption Standard in Galois/Counter Mode) chunked encryption and random-access chunk decryption verified to stay under `< 150 MB` browser RAM on multi-gigabyte Digital Imaging and Communications in Medicine (DICOM) and Whole-Slide Imaging (WSI) archives.
+- Unified Cryptographic SDK & Service Convergence: Consolidate cryptographic, keyed HMAC pseudonymization (`Issue #262`), and replay-safe EIP-712 verification (`chainId` and persistent nonces) across Bio-Block's frontend and backend services for clean promotion from `dev` to `main`.
+- Smart-Contract Gas Optimization & Adversarial Fuzzing: Refactor `DocumentStorage.sol` event indexing and storage patterns (`Issues #146` and `#156`) and deliver automated Foundry invariant fuzzing and chunk-tampering red-team suites.
+
+**Expected Outcomes:** A unified, production-hardened Bio-Block cryptographic access and streaming layer featuring per-dataset threshold proxy re-encryption, constant-memory multi-gigabyte browser streaming with random-access chunk decryption, hardened EIP-712 replay protection, gas-optimized Solidity contracts, and an automated adversarial red-team and fuzzing suite.
+
+**Required Skills:** TypeScript/JavaScript (Next.js/React, Web Crypto API), Python (FastAPI), and Solidity (Foundry/Hardhat). Prior experience with applied cryptography, IPFS, or smart-contract security testing is a plus.
+
+**Code Challenge:** Explore [healthyinc/bio-block](https://github.com/healthyinc/bio-block) (including `Issue #225` and `Issue #262` on the `dev` branch) and submit a pull request or minimal prototype demonstrating authenticated `AES-256-GCM` chunked browser streaming or replay-safe EIP-712 verification with automated tests.
+
+**Source Code:** https://github.com/healthyinc/bio-block
+
+**Discussion Forum:** https://github.com/healthyinc/bio-block/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate/Hard
+
+**Suggested AI Use:** AI-Developed (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
+**[12] CREST: Cyber-Physical Real-Time Execution and Sim-to-Real Workflow Toolkit.**
+
+**Mentors:** Venkata Reddy Bhimireddy (venkat -at- healthy.inc) and Erik Zvaigzne (erik.zvaigzne -at- gmail.com)
+
+**Overview:** This project scopes the embedded systems and robotics landscape to build a unified, general-purpose workflow framework for executing deterministic sense-compute-actuate pipelines across simulated physics environments and low-cost microcontrollers. Real-time hardware workflows—connecting peripheral buses such as Inter-Integrated Circuit (I2C), Serial Peripheral Interface (SPI), and Controller Area Network (CAN) to closed-loop actuators—can be declared as portable execution graphs, verified against desktop digital twins at zero hardware cost, and deployed unchanged onto resource-constrained Microcontroller Units (MCUs) operating in remote field, laboratory, or telehealth settings across Alaska and globally. These workflows can interoperate with upstream orchestrators and open-source ecosystems such as [WATER](https://github.com/healthyinc/WATER), [CONTROL-CORE](https://github.com/ControlCore-Project/), [Zephyr RTOS](https://www.zephyrproject.org/), [Micro-ROS](https://micro.ros.org/), [MuJoCo](https://mujoco.org/), and [Renode](https://renode.io/). The goal here is to develop CREST as a lightweight, Apache-2.0 runtime and Sim-to-Real hardware bus for reliable closed-loop robotics and microcontroller workflow execution.
+
+**Current Status:** This project is a newly initialized greenfield initiative extending our distributed workflow ecosystem ([WATER](https://github.com/healthyinc/WATER) and [CONTROL-CORE](https://github.com/ControlCore-Project/)) from cloud and edge containers down to deterministic bare-metal and Real-Time Operating System (RTOS) microcontrollers.
+
+_Potential areas of development:_
+- Declarative Embedded Workflow Graph & Multi-ISA Runtime: Compile portable `sense -> compute -> actuate` workflow specifications into zero-heap static-memory `Zephyr RTOS` real-time tasks (`1 kHz` loop rate) validated across emulated `ARM Cortex-M`, `RISC-V`, and `ESP32` targets.
+- Zero-Cost Lockstep Co-Simulation (`Renode` + `MuJoCo`): Build a deterministic co-simulation bridge connecting compiled `.elf` microcontroller firmware running in `Renode` to lightweight CPU-only physics digital twins in `MuJoCo` (pendulum, 2-axis gimbal, 3-axis gantry, and 6-Degree-of-Freedom robotic arm) requiring zero GPU or physical hardware purchases.
+- Upstream `WATER` & `CONTROL-CORE` Interoperability: Implement an edge-to-MCU workflow connector allowing containerized pipelines scheduled by `WATER` or `CONTROL-CORE` to deploy and monitor closed-loop microcontroller execution graphs with live Worst-Case Execution Time (WCET) and cycle-jitter inspection.
+- Peripheral Bus Virtualization & Chaos Fault-Injection Suite: Inject reproducible `I2C`/`SPI` wire disconnects, cyclic redundancy check (CRC) bit-flips, and deadline overruns in GitHub Actions Continuous Integration (CI), verifying deterministic `< 1 ms` watchdog actuator safe-state shutoffs.
+
+**Expected Outcomes:** An open-source, zero-hardware-cost implementation of the CREST workflow compiler, static-memory RTOS runtime, and deterministic `Renode` + `MuJoCo` co-simulation bridge validated across `ARM Cortex-M`, `RISC-V`, and `ESP32` targets, complete with upstream `WATER`/`CONTROL-CORE` workflow handoff, robotic digital-twin benchmarks, live WCET jitter telemetry, and automated peripheral bus-fault chaos testing.
+
+**Required Skills:** C/C++ or Rust (embedded/RTOS fundamentals) and Python. Students may also propose complementary embedded or simulation frameworks. Prior experience with Zephyr RTOS, Renode/QEMU, ROS 2/Micro-ROS, or physics simulators (MuJoCo) is a plus.
+
+**Code Challenge:** Build a small, zero-hardware-cost prototype connecting an emulated microcontroller binary in [Renode](https://renode.io/) (or Zephyr `native_sim`) to a lightweight Python/[MuJoCo](https://mujoco.org/) pendulum or gimbal loop with automated deadline and watchdog tests.
+
+**Source Code:** https://github.com/healthyinc/CREST (New Project).
+
+**Discussion Forum:** https://github.com/healthyinc/CREST/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate/Hard
+
+**Suggested AI Use:** AI-Developed (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
 
 
-**[11] Faro: High-throughput streaming and multimodal near-duplicate detection at scale.**
+
+**[13] Faro: High-throughput streaming and multimodal near-duplicate detection at scale.**
 
 **Mentors:** Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) and David P. Moxley (dpmoxley -at- alaska.edu).
 
