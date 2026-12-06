@@ -391,7 +391,7 @@ _Potential areas of development:_
 
 **Suggested AI Use:** AI-Developed (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
 
-
+***
 
 **[13] Faro: High-throughput streaming and multimodal near-duplicate detection at scale.**
 
