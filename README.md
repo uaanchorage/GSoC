@@ -331,7 +331,7 @@ _Potential areas of development:_
 
 **[11] Bio-Block: Decentralized Access Delegation and Authenticated Streaming.**
 
-**Mentors:** Karthik Sathish (karthiksathishjeemain -at- gmail.com) and Ashutosh Ingole (ashingole -at- gmail.com).
+**Mentors:** Karthik Sathish (karthiksathishjeemain -at- gmail.com), Santhil Kherwal (santhil.kherwal05 -at- gmail.com), and Ashutosh Ingole (ashingole -at- gmail.com).
 
 **Overview:** This project extends [Bio-Block](https://github.com/healthyinc/bio-block), an open-source decentralized document management system for healthcare and research datasets, to establish end-to-end cryptographic access control and memory-safe authenticated streaming without relying on shared client keys or trusted intermediary servers. Datasets stored on decentralized storage such as the InterPlanetary File System (IPFS) should only become decryptable by authorized researchers after verifiable on-chain settlement, even when streaming multi-gigabyte medical archives across low-bandwidth or rural clinic networks in places such as Alaska. This security architecture can combine browser-native authenticated chunked encryption via the [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/), threshold proxy re-encryption (PRE) primitives such as [pyUmbral](https://github.com/nucypher/pyUmbral) or [Threshold TACo](https://docs.threshold.network/applications/threshold-access-control), keyed Hash-based Message Authentication Code (HMAC) pseudonymization, and replay-resistant typed request signing under Ethereum Improvement Proposal 712 ([EIP-712](https://eips.ethereum.org/EIPS/eip-712)). The goal here is to unify and harden Bio-Block into a zero-trust reference platform for verifiable research data exchange.
 
