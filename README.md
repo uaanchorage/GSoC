@@ -148,7 +148,7 @@ _Potential areas of development:_
 
 **[5] BASTION: Binary Analysis and Security Testing via Interactive Open-source Networks in Rust.**
 
-**Mentors:** Jia Song (jsong -at- uidaho.edu), Rahul Jagwani (rahuljagwani1012 -at- gmail.com), and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+**Mentors:** Jia Song (jsong -at- uidaho.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
 
 **Overview:** Undergraduate cybersecurity and distributed-systems courses often struggle to bridge binary vulnerability discovery, high-assurance coding standards (such as MISRA-C), and realistic networked services, especially as learners increasingly adopt Super Intelligence (SI) coding assistants that can silently introduce memory-safety flaws and protocol defects. [BASTION](https://github.com/KathiraveluLab/BASTION) (Binary Analysis and Security Testing via Interactive Open-source Networks) is an open-source, containerized security-testing and gamified fuzzing framework built in [Rust](https://www.rust-lang.org/) atop [LibAFL](https://github.com/AFLplusplus/LibAFL) (alongside [AFL++](https://aflplus.plus/) and sanitizer instrumentation). BASTION converts coverage-calibrated fuzzing, automated grammar-based protocol fuzzing, MISRA-C static compliance checking, and binary crash triage into reproducible, hands-on interactive quests over realistic distributed C/C++ services. Learners instrument fuzzing harnesses, calibrate branch coverage, patch malformed-input crashes and synthetic privacy-policy leaks, and validate compliance before promoting hardened services, while instructors can export self-contained modules to the national [CLARK](https://clark.center/) cybersecurity digital library and stream structured progress telemetry to precision-education platforms such as [PERSONA](https://github.com/KathiraveluLab/PERSONA).
 
@@ -418,6 +418,34 @@ _Potential areas of development:_
 **Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
 
 ***
+
+**[14] Visual Simulink-Style Drag-and-Drop Front-End for Many-to-Many Directed Hypergraph (DHG) Workflows in Ararat.**
+
+**Mentors:** Rahul Jagwani (rahuljagwani1012 -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+
+**Overview:** Distributed scientific and cyber-physical workflows across the Edge-Fog-Cloud compute continuum (such as closed-loop neuromodulation, federated Earth-Observation analytics, and redundant multi-sensor hazard monitoring) increasingly rely on cyclic feedback loops, multi-destination fan-out, energy- and carbon-aware placement, and runtime topology adaptation. [Ararat](https://github.com/KathiraveluLab/Ararat) is a graph-native workflow orchestration framework written in Mojo and backed by Neo4j that supports general many-to-many Directed Hypergraphs (DHGs), where a single hyperedge connects a set of source services to a set of destination services ($H = (T, D)$, $|T| \ge 1, |D| \ge 1$) alongside conjunctive (`ALL`) and disjunctive (`ANY`) cohort join semantics. Currently, users must author and modify workflow topologies manually in YAML 1.2 or via raw HTTP JSON calls, which is error-prone for complex multi-source hyperedges and offers no live visual visibility into active execution state, cohort failovers, or physical host mappings. This project will design and build an intuitive, MATLAB Simulink-style drag-and-drop visual workflow studio and live control dashboard for Ararat.
+
+**Current Status:** Ararat already provides a complete backend orchestration engine and Northbound control interface without a graphical front-end. Its Mojo and Neo4j control plane (`src/controller/neo4j_orchestrator.mojo`, `src/core/hyperedge.mojo`, `src/infra/parser.mojo`) supports declarative YAML 1.2 ingestion, general many-to-many hyperedges (`sources: [...]` to `destinations: [...]`), `join_mode` (`ALL` or `ANY`) disjunctive cohort failover, cyclic feedback loops (`dst <= src`), synchronous (`is_blocking: 1`) vs. asynchronous thin edges (`is_blocking: 0`), multi-runtime execution (local Python, Docker, Singularity), and compiled Mojo multi-objective placement policies (`LATENCY_FIRST`, `ENERGY_AWARE`, `CARBON_AWARE`, `COST_AWARE`, `BALANCED_GREEN`). A lightweight Northbound HTTP API (`scripts/northbound_api.py`) already exposes `GET /health`, `GET /topology` (live `:ServiceNode` states, `join_mode`, and multi-source `:Hyperedge` `sources`/`destinations`), `GET /policy`, `POST /policy`, `POST /hotswap` (atomic zero-downtime multi-source hyperedge updates), and `GET /provenance` (Workflow Run RO-Crate 1.1 JSON-LD / W3C PROV SHA-256 lineage), protected by optional constant-time Bearer token authentication. Four reference workflows are bundled in `workflows/` (`neuromodulation.yaml`, `dynamic_update.yaml`, `carbon_aware_eo.yaml`, and `multisource_fusion.yaml`).
+
+**Expected Outcomes:** A production-quality, open-source web front-end (Simulink-style visual workflow studio and live control dashboard) integrated with Ararat's YAML 1.2 schema and Northbound HTTP API, enabling researchers to visually author, validate, deploy, monitor, hot-swap, and audit general many-to-many Directed Hypergraph workflows and FAIR RO-Crate provenance with zero manual JSON/YAML editing.
+
+**Required Skills:** TypeScript/JavaScript (React, Svelte, or Vue with graph/diagramming libraries such as React Flow or Cytoscape.js), Python (HTTP/REST integration), YAML/JSON-LD, and familiarity with Docker and graph concepts (Neo4j/Cypher is a plus).
+
+**Code Challenge:** Submit a minimal working web prototype (or repository PR/link) that parses `workflows/multisource_fusion.yaml`, visually renders its 6 service nodes (showing `join_mode: ANY` badges on Nodes 4 and 5) and both many-to-many hyperedges (`{0, 1} -> {4, 5}` and `{2, 3} -> {4, 5}`) using explicit hyperedge junctions, lets a user interactively add/edit a source or destination connection, and exports valid Ararat YAML 1.2. Include a brief architectural note on connecting the canvas to `GET /topology` and `POST /hotswap`.
+
+**Source Code:** https://github.com/KathiraveluLab/Ararat
+
+**Discussion Forum:** https://github.com/KathiraveluLab/Ararat/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
+
+***
+
+
 You are welcome to propose new open-source project ideas, especially those that serve the state of Alaska and its people. Please use the below template to create new project ideas. However, if you are proposing a new project idea as a contributor, make sure they are relevant to Alaska specifically and the circumpolar north in general. Also, contact potential mentors from the above-listed mentors and confirm their interest in your project idea before drafting an entire proposal based on your own idea.
 
 ***
