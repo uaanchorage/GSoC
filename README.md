@@ -395,7 +395,7 @@ _Potential areas of development:_
 
 **[13] Faro: High-throughput streaming and multimodal near-duplicate detection at scale.**
 
-**Mentors:** Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu) and David P. Moxley (dpmoxley -at- alaska.edu).
+**Mentors:** Daksh Pathak (pathakdaksh1601-at-gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu).
 
 **Overview:** Near-duplicate data pervades modern data-intensive workflows: copy-forward clinical progress notes in healthcare, burst photographs and repeated journal entries in digital recovery platforms such as [DREAMS](https://github.com/KathiraveluLab/DREAMS), and redundant web or synthetic documents polluting Retrieval-Augmented Generation (RAG) and agentic AI pipelines. [Faro](https://github.com/KathiraveluLab/Faro/) is a fast near-duplicate detection framework written in Go using MinHash and Locality-Sensitive Hashing (LSH). Currently, batch text deduplication cannot serve real-time multimodal streams or isolate small meaningful changes (deltas) inside largely duplicated records. This project extends Faro into a streaming, multimodal near-duplicate detection engine and microservice capable of indexing text spans, perceptual image sketches, and quantized embeddings in real time.
 
