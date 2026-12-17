@@ -298,7 +298,7 @@ _Potential areas of improvement:_
 ***
 **[10] DIA: Creating Shareable "Albums" from Locally Stored DICOM Images.**
 
-**Mentors:** Ananth Reddy (bananthreddy30 -at- gmail.com) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu)
+**Mentors:** Santhil Kherwal (santhil.kherwal05 -at- gmail.com) and Ananth Reddy (bananthreddy30 -at- gmail.com)
 
 **Overview:** DICOM datasets downloaded from PACS environments typically remain on local research servers or clusters where a DICOM retriever (`C-MOVE`) runs. To conduct imaging experiments, researchers must query textual DICOM metadata to isolate relevant subsets of studies and share those curated subsets with collaborators. Currently, creating and sharing structured "albums" from locally stored DICOM images is cumbersome and often relies on manual file-transfer workarounds (such as `rclone`). [DIA](https://github.com/KathiraveluLab/dia) (DICOM Image Albums) is a dedicated [Elixir](https://elixir-lang.org/)-based repository in KathiraveluLab created to turn locally stored DICOM collections into queryable, shareable research albums integrated with open-source medical imaging viewers.
 
