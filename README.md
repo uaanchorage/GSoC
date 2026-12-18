@@ -238,7 +238,7 @@ _Potential areas of development:_
 
 **[8] Saudade: Co-creating personalized "precision games" from fond memories using Super Intelligence (SI) Loop Engineering.**
 
-**Mentors:** David P. Moxley (dpmoxley -at- alaska.edu) and Pradeeban Kathiravelu (pkathiravelu -at- alaska.edu).
+**Mentors:** David P. Moxley (dpmoxley -at- alaska.edu) and Naman Jain (namanjain9271 -at- gmail.com) 
 
 **Overview:** Building on [DREAMS](https://github.com/KathiraveluLab/DREAMS), which digitizes personal memories such as drawings and photographs to support recovery and emotional well-being, [Saudade](https://github.com/KathiraveluLab/saudade/) is a new project that expands digitized artistic expression into interactive, AI-assisted "precision games." As a motivating prototype, [memories](https://kathiravelulab.github.io/memories/) ([source](https://github.com/KathiraveluLab/memories)) recreates a public transport and neighborhood exploration experience across Lisboa based on one creator's fond memories. For another person, that cherished setting will be entirely different: another city, a childhood neighborhood, a historical era, or an imaginative world such as an underwater mermaid kingdom. Unlike traditional serious games where software engineers build a single game for end users and maintenance stalls once developers move on, **Saudade** turns the players themselves into the game developers through a guided "Game Development Workshop." Using **Super Intelligence (SI) Loop Engineering**, autonomous and self-verifying agentic control loops guide non-programmers from personal stories, sketches, or photos to a playable, browser-ready personalized game within a workshop setting. Because participants may carry difficult past experiences, Saudade incorporates strict content and safety guardrails that orient creators toward uplifting memories ("their happy place") and prevent violent or disturbing themes. Furthermore, when workshop participants play and review one another's portfolios, structured evaluation guardrails ensure appreciative, constructive peer feedback rather than dismissive critiques.
 
@@ -442,6 +442,40 @@ _Potential areas of development:_
 **Difficulty Level:** Intermediate
 
 **Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
+***
+**[15] EpiHealth: Epidemiological & Environmental Public Health Intelligence Android Application.**
+
+**Mentors:** *Monjoy Saha (monjoy.saha@ahduni.edu.in)*
+
+**Overview:** Existing consumer health applications focus almost exclusively on isolated individual metrics—such as step counts, sleep duration, or calorie logging—while remaining blind to real-time environmental and epidemiological hazards surrounding the user. Conversely, standard weather and air-quality apps display raw meteorological data without translating those numbers into actionable preventive health or dietary guidance. **EpiHealth (Epidemiological & Environmental Public Health Intelligence)** is an open-source, real-time GPS-enabled Android platform designed to bridge this gap for public health promotion. While engineered with a modular, global-ready architecture, its initial deployment focuses on the dynamic environmental and public health realities of Indian cities (such as severe urban PM2.5/PM10 smog episodes, extreme summer heatwaves and UV spikes, monsoon waterlogging, and seasonal vector-borne disease outbreaks like dengue and malaria). EpiHealth continuously fuses live device GPS telemetry with real-time meteorological, Air Quality Index (AQI), UV, pollen/allergen, and public health surveillance feeds. Based on the user's live micro-environment, the app identifies high-risk geographic zones to avoid and delivers instant, context-aware preventive guidance—including specific dietary and hydration recommendations (e.g., antioxidant- and vitamin C-rich foods during high-AQI/smog days, electrolyte and cooling hydration prompts during heatwave alerts, and immunity-supporting nutrition during monsoon outbreaks). To support end-to-end public health workflows, EpiHealth provides a dual-interface architecture: a **real-time, GPS-driven Public User Android App** and a role-based **Public Health Admin Portal** for municipal health authorities and researchers to manage live geofenced hazard zones, verify local reports, and broadcast instant health advisories.
+
+**Current Status:** EpiHealth is a newly proposed project idea for GSoC 2027. It establishes an end-to-end mobile client, a real-time spatial ingestion backend, and an administrative management portal tailored initially for urban Indian environments (such as Ahmedabad and other major metro regions) with pluggable data connectors for global adoption, ready for community piloting and applied public health informatics research.
+
+**Potential areas of development:**
+
+* **Real-Time Environmental & Epidemiological Ingestion Engine:** Build modular backend connectors polling live real-time APIs (such as India Meteorological Department/IMD alerts, CPCB/SAFAR/OpenAQ air quality feeds, Open-Meteo, and public health surveillance bulletins, alongside global equivalents) into a spatial database (PostgreSQL/PostGIS) with continuous risk-threshold evaluation and provenance tracking.
+* **Live GPS-Enabled Public User Android App (Kotlin / Jetpack Compose):** Develop a responsive, battery-efficient Android application featuring continuous foreground/background GPS geofencing, live interactive hazard-overlay maps (MapLibre/OpenStreetMap), real-time environmental dashboards, and instant zone-avoidance alerts when approaching unhealthy micro-climates (e.g., high-pollution traffic corridors, heat-island zones, or waterlogged outbreak clusters).
+* **Evidence-Backed Health & Nutritional Recommendation Module:** Implement a transparent, rule-based and extensible recommendation engine mapping live environmental stressors (e.g., PM2.5 spikes, heatwaves, UV surges, high humidity/monsoon alerts) to actionable guidance on areas to avoid, protective precautions, and preferred locally relevant foods and hydration.
+* **Role-Based Public Health Admin Interface:** Build a dedicated administrative web/tablet console enabling public health officials and researchers to draw custom geofenced hazard polygons, publish verified real-time regional bulletins, moderate live user-submitted hazard reports, configure alert thresholds, and analyze anonymized, privacy-preserving community exposure trends.
+* **Low-Latency Push Alerts & Live Data Streaming:** Implement real-time WebSockets/Server-Sent Events (SSE) and Firebase Cloud Messaging (FCM) pipelines so environmental spikes, new outbreak clusters, and Admin-issued geofence warnings reach affected users' Android devices within seconds.
+* **Reproducible Testing, Privacy & Research Evaluation:** Deliver containerized backend deployment, automated unit/UI test suites, strict GPS privacy controls (on-device geofence matching where possible), and a pilot usability/efficacy report suitable for co-authoring a public health informatics paper.
+
+**Expected Outcomes:** A modular, well-tested open-source platform comprising a real-time GPS-enabled Public User Android application, a live environmental/epidemiological ingestion and recommendation backend, and a full-featured Admin management interface. Deliverables include containerized deployment scripts, automated test suites, comprehensive contributor documentation, and a pilot evaluation report supporting collaborative research in environmental and public health informatics.
+
+**Required Skills:** Android development (Kotlin, Jetpack Compose, Android Location/Geofencing APIs, Firebase Cloud Messaging), backend REST & real-time streaming engineering (Python/FastAPI or Node.js, WebSockets), geospatial data handling (PostgreSQL/PostGIS, GeoJSON), frontend web development (React/TypeScript for the Admin interface), and Git/GitHub workflows. Interest in public health informatics, epidemiology, nutrition science, or environmental health is beneficial.
+
+**Code Challenge:** Prior experience with Android development (Kotlin), geospatial APIs, or real-time data pipelines is beneficial. Establish your experience through prior public repositories or code samples, and include a brief prototype (e.g., a lightweight Android app screen or Python + Kotlin proof-of-concept) that captures live GPS coordinates, queries a public weather and AQI API (such as OpenAQ or Open-Meteo for an Indian city), and outputs a real-time zone safety status alongside a context-aware dietary/health recommendation.
+
+**Source Code:** https://github.com/monjoybme/EpiHealth (New Project)
+
+**Discussion Forum:** https://github.com/monjoybme/EpiHealth/discussions
+
+**Effort:** 350 Hours
+
+**Difficulty Level:** Intermediate
+
+**Suggested AI Use:** Moderate (Applicants may choose to indicate: None/Minimal/Moderate/AI-Developed).
+
 
 ***
 
