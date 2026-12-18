@@ -468,7 +468,7 @@ _Potential areas of development:_
 
 **Source Code:** https://github.com/monjoybme/EpiHealth (New Project)
 
-**Discussion Forum:** https://github.com/monjoybme/EpiHealth
+**Discussion Forum:** https://github.com/monjoybme/EpiHealth/discussions
 
 **Effort:** 350 Hours
 
