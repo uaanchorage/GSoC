@@ -442,10 +442,12 @@ _Potential areas of development:_
 **Difficulty Level:** Intermediate
 
 **Suggested AI Use:** Flexible (Applicants must indicate: None/Minimal/Moderate/AI-Developed).
+
 ***
+
 **[15] EpiHealth: Epidemiological & Environmental Public Health Intelligence Android Application.**
 
-**Mentors:** Monjoy Saha (monjoy.saha -at- ahduni.edu.in)
+**Mentors:** Monjoy Saha (monjoy.saha -at- ahduni.edu.in) and Banuja Acharya (banujabiotech -at- gmail.com)
 
 **Overview:** Existing consumer health applications focus almost exclusively on isolated individual metrics—such as step counts, sleep duration, or calorie logging—while remaining blind to real-time environmental and epidemiological hazards surrounding the user. Conversely, standard weather and air-quality apps display raw meteorological data without translating those numbers into actionable preventive health or dietary guidance. **EpiHealth (Epidemiological & Environmental Public Health Intelligence)** is an open-source, real-time GPS-enabled Android platform designed to bridge this gap for public health promotion. While engineered with a modular, global-ready architecture, its initial deployment focuses on the dynamic environmental and public health realities of Indian cities (such as severe urban PM2.5/PM10 smog episodes, extreme summer heatwaves and UV spikes, monsoon waterlogging, and seasonal vector-borne disease outbreaks like dengue and malaria). EpiHealth continuously fuses live device GPS telemetry with real-time meteorological, Air Quality Index (AQI), UV, pollen/allergen, and public health surveillance feeds. Based on the user's live micro-environment, the app identifies high-risk geographic zones to avoid and delivers instant, context-aware preventive guidance—including specific dietary and hydration recommendations (e.g., antioxidant- and vitamin C-rich foods during high-AQI/smog days, electrolyte and cooling hydration prompts during heatwave alerts, and immunity-supporting nutrition during monsoon outbreaks). To support end-to-end public health workflows, EpiHealth provides a dual-interface architecture: a **real-time, GPS-driven Public User Android App** and a role-based **Public Health Admin Portal** for municipal health authorities and researchers to manage live geofenced hazard zones, verify local reports, and broadcast instant health advisories.
 
