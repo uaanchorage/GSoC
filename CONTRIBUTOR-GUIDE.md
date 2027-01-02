@@ -64,6 +64,12 @@ Please note and justify the level of AI use you anticipate in completing this pr
 
 No AI use, medium-level AI use (elaborate on how and why AI will be used), or full AI-assisted coding (elaborate how the generated code will be tested). We surely do not want you to mark "No AI use" and then use AI to complete the 350-hours project in 10-hours. ;) Be truthful and fair.
 
+**8.1) AI Use in this proposal**
+
+In addition to your AI use in the GSoC itself, pls make sure to indicate the AI use in your proposal and the pull request.
+
+"I used (or will use) an AI tool" is not sufficient. Such vague mentions may disqualify or rank you lower. You should clearly indicate the tool (such as Google Antigravity) and model (such as Gemini, Claude Opus 5.5, ...) that you have used and will use.
+
 **9) Project Schedule**
 
 Break the timeline into periods of around seven days. Smaller time windows (7 days or fewer) are encouraged to make progress easier to track.
