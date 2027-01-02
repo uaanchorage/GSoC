@@ -37,3 +37,7 @@ These metrics include,
 9. Curiosity and interest in research is a plus.
 
     This is not a deal-breaker since GSoC is a coding activity. But most of our project ideas include a research component. If you are interested in research and planning for grad school, Alaska maybe a good fit for you. After all, most of our project ideas are mentored by university faculty.
+
+10. Properly following the contributor guide.
+
+    We have provided an extensive contributor guide. A proposal that does not adhere to the provided template will be ranked lower. Every requested detail must be filled in / included in your proposal.
